@@ -1,0 +1,24 @@
+ALEX MORGAN
+Data Analyst
+alex.morgan@example.test | +1-202-555-0148 | Example City
+
+SUMMARY
+Analytical professional with experience building reports and automating recurring data tasks.
+
+SKILLS
+Python, SQL, Excel, Power BI, pandas, data cleaning, dashboard development
+
+EXPERIENCE
+Data Analyst | Example Analytics Studio | Jan 2023 - Dec 2024
+- Built weekly KPI reports for sales and operations teams.
+- Automated data validation checks and reduced manual review effort.
+
+EDUCATION
+BSc, Information Systems | Example State University | 2022
+
+CERTIFICATIONS
+Power BI Data Analyst - Example Learning (2024)
+
+PROJECTS
+Retail Performance Dashboard
+- Created a dashboard to compare revenue, orders, and product trends.
