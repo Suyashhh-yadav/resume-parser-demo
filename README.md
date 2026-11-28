@@ -5,7 +5,17 @@
 [![Security Audited](https://img.shields.io/badge/security-audited-brightgreen.svg)](#security--defensive-engineering)
 [![Tests: 14/14 Passed](https://img.shields.io/badge/tests-14%2F14%20passed-success.svg)](#test-suite--quality-engineering)
 
-A production-grade, modular document-processing engine that extracts semi-structured candidate data from PDF, DOCX, and TXT files, performs defensive security sanitization, classifies technical skills taxonomically, computes profile completeness & parsing confidence scores, and formats standardized executive DOCX and JSON profiles.
+A modular, deterministic document-processing engine that extracts candidate data from PDF, DOCX, and TXT files using rule-based regex and section heuristics, performs defensive security sanitization, classifies technical skills taxonomically, computes profile completeness & parsing confidence scores, and formats standardized DOCX and JSON profiles.
+
+> **Relationship to Production Work:** This repository is a **sanitized, offline regex-only demo** (`PDF/DOCX/TXT`, synthetic sample in `data/samples/sample_resume.txt`) built to demonstrate clean parsing architecture and testing without proprietary templates or API keys. The production resume-formatting pipeline built at Technoedge Learning Services Ltd used the **Gemini API** alongside `pandas`, `openpyxl`, `python-docx`, and `pdfplumber` across PDF, Word, Excel, and image formats.
+
+---
+
+## 🎯 Problem, Method & Verification Findings
+
+- **Problem:** Converting inconsistent candidate/trainer resumes into standardized company profile templates took ~22 minutes manually per document (estimated baseline).
+- **Method:** Rule-based section segmentation, regex extraction (email, phone, LinkedIn, GitHub, date ranges), skill taxonomy classification, and automated DOCX/JSON rendering with path-traversal and prompt-injection guards.
+- **Verification:** `14/14` unit tests pass (`pytest -v`), validating contact extraction, banner filtering, date-range vs. phone disambiguation, prompt-injection detection, and DOCX generation on synthetic sample inputs.
 
 ---
 
